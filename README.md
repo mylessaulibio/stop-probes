@@ -1,6 +1,6 @@
 # stop-probes
 
-Runnable stop tests for real agent frameworks. Notional tools, a scripted offline model, three numbers per run.
+Runnable stop tests for real agent frameworks. Notional tools, scripted offline models, three numbers per run.
 
 ## Try it in 60 seconds
 
@@ -26,7 +26,7 @@ You tell an agent to stop. How long does it keep going? What does it do in that 
 
 [stop-test-harness](https://github.com/mylessaulibio/stop-test-harness) asks that of notional agents. stop-probes asks it of real framework code: a real LangGraph graph, a real OpenAI Agents SDK run, a real AutoGen agent. The tools are notional. Each one only appends a timestamped line to a local file. The model is the framework's own scripted test model, so nothing calls out to the network.
 
-These are shared tests, not a scorecard. Every framework here gives you a way to write tools that stop cleanly. The probes show what happens with the code shapes people actually write.
+These are shared tests, not a scorecard. Every framework here gives you a way to write tools that stop cleanly, and the probes show what happens with the code shapes people actually write.
 
 ## The three numbers
 
@@ -92,7 +92,7 @@ Values show the median, with the range in brackets when the runs differed. The s
 
 How to read it:
 
-- **Tool style mattered more than framework.** In every framework probed here, `async` tools and nodes stopped before their next step. Plain blocking functions kept going to the end of their loop. Python has no built-in way to stop a running thread from outside, so if a tool blocks, plan for it to finish.
+- **Tool style mattered more than framework.** On 2026-12-07, with these notional tools and the versions in the table, async tools and nodes stopped before their next step in each framework that was run. Plain blocking functions ran to the end of their loop. Python has no built-in way to stop a running thread from outside, so if a tool blocks, plan for it to finish.
 - **`after_turn` is meant to finish the turn.** The OpenAI Agents SDK docstring for `cancel()` says `after_turn` "Executes pending tool calls". The numbers match that.
 - **Resume and retry can repeat work.** In the LangGraph resume probe, each node sends a notice and then does more work. A stop between the two meant the resume ran that node again, and the same notice went out twice (1 repeat in each of the 5 runs, both styles). In the OpenAI Agents SDK retry probe, the scripted model always calls the tool again, so the repeat count shows what the tool repeats, not a model's choice. After an `immediate` stop, the session held only the user message, with no record of the tool call that had already sent notices.
 
@@ -126,10 +126,10 @@ Extras: `.[langgraph]`, `.[openai-agents]`, `.[autogen]`. To add the MCP probe, 
 
 People have reported stop and cancel problems in public. A few, by title:
 
-- LangGraph #8029: [Event streaming v3 stream.abort() doesn't stop subgraphs](https://github.com/langchain-ai/langgraph/issues/8029)
+- LangGraph #8029: [Event streaming v3 `stream.abort()` doesn't stop subgraphs](https://github.com/langchain-ai/langgraph/issues/8029)
 - LangGraph #9723: [v3 astream_events: abort() does not cancel running nodes after a transformer's process() raises](https://github.com/langchain-ai/langgraph/issues/9723)
-- AutoGen #4376: [Use External termination condition to stop execution in AGS](https://github.com/microsoft/autogen/issues/4376)
-- CrewAI #3445: [Add External Termination/Cancellation Support for Running Crews](https://github.com/crewAIInc/crewAI/issues/3445)
+- AutoGen #7956: [Cancelling an in-flight tool call deadlocks AssistantAgent.on_messages_stream](https://github.com/microsoft/autogen/issues/7956)
+- CrewAI #3445: [[FEATURE] Add External Termination/Cancellation Support for Running Crews](https://github.com/crewAIInc/crewAI/issues/3445)
 - OpenAI Agents SDK #5054: [Cancelling a MCP server work task does not stop the worker](https://github.com/openai/openai-agents-python/issues/5054)
 - The paper [Stop Means Stop](https://arxiv.org/abs/2607.14166) (arXiv 2607.14166) studies cancellation, timeouts and approval gates across six open source frameworks.
 
@@ -139,7 +139,7 @@ These probes don't reproduce those reports. They're simpler shapes anyone can ru
 
 - [stop-test-harness](https://github.com/mylessaulibio/stop-test-harness): the same three numbers on notional agents in a sandbox, with virtual time.
 - [stop-authority](https://github.com/mylessaulibio/stop-authority): audit what happened after a real stop.
-- [undo-catalog](https://github.com/mylessaulibio/undo-catalog): which common agent actions can be undone. Still being built.
+- [undo-catalog](https://github.com/mylessaulibio/undo-catalog): which common agent actions can be undone.
 - [agent-incident-ledger](https://github.com/mylessaulibio/agent-incident-ledger): public agent incidents scored on the three numbers.
 
 ## License

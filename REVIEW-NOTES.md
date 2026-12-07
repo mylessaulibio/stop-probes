@@ -35,7 +35,7 @@ langgraph 1.2.25, langchain-core 1.9.2, openai-agents 0.26.2 (openai 3.65.0), au
 
 - langgraph #8029, closed, "Event streaming v3 `stream.abort()` doesn't stop subgraphs"
 - langgraph #9723, open, "v3 astream_events: abort() does not cancel running nodes after a transformer's process() raises"
-- autogen #4376, open, "Use External termination condition to stop execution in AGS". Note: Research described it as a cancellation token not honored down the stack. Only the title was checked, so the README cites the title only.
+- autogen #7956, open, created 2026-07-14, "Cancelling an in-flight tool call deadlocks AssistantAgent.on_messages_stream". Confirmed with `gh api repos/microsoft/autogen/issues/7956` on 2026-12-07 (state open, title exact). #4376 was dropped: its title is an AutoGen Studio feature request, and it is not about AssistantAgent.run(), which is what the probes call.
 - crewAI #3445, closed, "[FEATURE] Add External Termination/Cancellation Support for Running Crews"
 - openai-agents-python #5054, closed, "Cancelling a MCP server work task does not stop the worker"
 - arXiv 2607.14166 "Stop Means Stop", v3. Abstract read through the arXiv API: control primitives' contract "holds on none of six widely used open-source frameworks." README says only that it studies cancellation, timeouts and approval gates across six open source frameworks.
@@ -46,10 +46,10 @@ Verified 2026-12-07 (ET) on the box: git clone of the local repo (not yet on Git
 
 ## Wording checks
 
-No em dashes; none of the banned words; no "first"; no "we"; Brake Drill line used verbatim as given by the voice reviewer.
+No em dashes; none of the banned words; no "first"; no "we"; Brake Drill line used verbatim as given by the voice reviewer. Fact-check and voice review of 2026-12-07 applied: #4376 replaced by #7956; #8029 and #3445 titles match the official issue titles, including backticks and the [FEATURE] prefix; the tool-style headline is kept, with the scoped sentence from the fact-check right after it; line 3 and the About line use "scripted offline models"; "Still being built." removed from the undo-catalog link.
 
 ## Proposed GitHub About and topics
 
-About (105 characters): Runnable stop tests for agent frameworks. Notional tools, offline scripted models, three numbers per run.
+About (105 characters): Runnable stop tests for agent frameworks. Notional tools, scripted offline models, three numbers per run.
 
 Topics: ai-agents, agentic-ai, ai-safety, ai-governance, langgraph, openai-agents, autogen, mcp, cancellation, testing
