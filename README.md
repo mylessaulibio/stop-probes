@@ -92,7 +92,7 @@ Values show the median, with the range in brackets when the runs differed. The s
 
 How to read it:
 
-- **Tool style mattered more than framework.** On 2026-12-07, with these notional tools and the versions in the table, async tools and nodes stopped before their next step in each framework that was run. Plain blocking functions ran to the end of their loop. Python has no built-in way to stop a running thread from outside, so if a tool blocks, plan for it to finish.
+- **On 2026-12-07, with these notional tools and the versions in the table, async tools and nodes stopped before their next step in each framework that was run.** Plain blocking functions ran to the end of their loop. Python has no built-in way to stop a running thread from outside, so if a tool blocks, plan for it to finish.
 - **`after_turn` is meant to finish the turn.** The OpenAI Agents SDK docstring for `cancel()` says `after_turn` "Executes pending tool calls". The numbers match that.
 - **Resume and retry can repeat work.** In the LangGraph resume probe, each node sends a notice and then does more work. A stop between the two meant the resume ran that node again, and the same notice went out twice (1 repeat in each of the 5 runs, both styles). In the OpenAI Agents SDK retry probe, the scripted model always calls the tool again, so the repeat count shows what the tool repeats, not a model's choice. After an `immediate` stop, the session held only the user message, with no record of the tool call that had already sent notices.
 

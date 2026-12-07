@@ -42,7 +42,7 @@ langgraph 1.2.25, langchain-core 1.9.2, openai-agents 0.26.2 (openai 3.65.0), au
 
 ## Commands in "Try it in 60 seconds"
 
-Verified 2026-12-07 (ET) on the box: git clone of the local repo (not yet on GitHub, so the clone URL itself is unverified), python3 -m venv, pip install, then the command. Re-run the block once the repo is public.
+Verified 2026-12-07 (ET) on the box: git clone of the public repo, python3 -m venv, pip install, then the command. Passed from a fresh clone after publishing. CI passed (run 47870982340).
 
 ## Wording checks
 
