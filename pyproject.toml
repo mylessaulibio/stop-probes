@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stop-probes"
+version = "0.1.0.dev0"
+description = "Runnable stop tests for agent frameworks. Notional tools, scripted offline models, three numbers per run."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "Myles Saulibio" }]
+dependencies = []
+
+[project.optional-dependencies]
+# Pinned to the versions the probes ran against on 2026-12-07.
+langgraph = ["langgraph==1.2.25"]
+openai-agents = ["openai-agents==0.26.2"]
+autogen = ["autogen-agentchat==0.7.5", "autogen-ext==0.7.5"]
+test = ["pytest>=8"]
+
+[project.scripts]
+stop-probes = "stop_probes.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

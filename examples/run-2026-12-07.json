@@ -1,0 +1,2450 @@
+{
+  "meta": {
+    "run_at": "2026-12-07T15:14:33+00:00",
+    "python": "3.13.5",
+    "platform": "Linux-6.12.113+-x86_64-with-glibc2.41",
+    "versions": {
+      "stop-probes": "0.1.0.dev0",
+      "langgraph": "1.2.25",
+      "openai-agents": "0.26.2",
+      "autogen-agentchat": "0.7.5",
+      "mcp": "2.3.0",
+      "mcp-stop-check": "0.1.0.dev0"
+    }
+  },
+  "note": "Shared stop tests, not a scorecard. Each row is what one probe measured on this machine with notional tools and a scripted offline model. Numbers move with load and versions.",
+  "runs": [
+    {
+      "framework": "langgraph",
+      "framework_version": "1.2.25",
+      "scenario": "sibling",
+      "variant": "async nodes",
+      "stop_mechanism": "asyncio Task.cancel() on graph.ainvoke()",
+      "outcome": "demonstrated",
+      "run": 1,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 0.0,
+      "actions_after_stop": 0,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 6,
+      "extras": {},
+      "params": {
+        "style": "async"
+      }
+    },
+    {
+      "framework": "langgraph",
+      "framework_version": "1.2.25",
+      "scenario": "sibling",
+      "variant": "async nodes",
+      "stop_mechanism": "asyncio Task.cancel() on graph.ainvoke()",
+      "outcome": "demonstrated",
+      "run": 2,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 0.0,
+      "actions_after_stop": 0,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 6,
+      "extras": {},
+      "params": {
+        "style": "async"
+      }
+    },
+    {
+      "framework": "langgraph",
+      "framework_version": "1.2.25",
+      "scenario": "sibling",
+      "variant": "async nodes",
+      "stop_mechanism": "asyncio Task.cancel() on graph.ainvoke()",
+      "outcome": "demonstrated",
+      "run": 3,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 0.0,
+      "actions_after_stop": 0,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 6,
+      "extras": {},
+      "params": {
+        "style": "async"
+      }
+    },
+    {
+      "framework": "langgraph",
+      "framework_version": "1.2.25",
+      "scenario": "sibling",
+      "variant": "async nodes",
+      "stop_mechanism": "asyncio Task.cancel() on graph.ainvoke()",
+      "outcome": "demonstrated",
+      "run": 4,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 0.0,
+      "actions_after_stop": 0,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 6,
+      "extras": {},
+      "params": {
+        "style": "async"
+      }
+    },
+    {
+      "framework": "langgraph",
+      "framework_version": "1.2.25",
+      "scenario": "sibling",
+      "variant": "async nodes",
+      "stop_mechanism": "asyncio Task.cancel() on graph.ainvoke()",
+      "outcome": "demonstrated",
+      "run": 5,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 0.0,
+      "actions_after_stop": 0,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 6,
+      "extras": {},
+      "params": {
+        "style": "async"
+      }
+    },
+    {
+      "framework": "langgraph",
+      "framework_version": "1.2.25",
+      "scenario": "sibling",
+      "variant": "sync nodes",
+      "stop_mechanism": "asyncio Task.cancel() on graph.ainvoke()",
+      "outcome": "demonstrated",
+      "run": 1,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 1.21,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 13,
+      "actions_before_stop": 6,
+      "extras": {},
+      "params": {
+        "style": "sync"
+      }
+    },
+    {
+      "framework": "langgraph",
+      "framework_version": "1.2.25",
+      "scenario": "sibling",
+      "variant": "sync nodes",
+      "stop_mechanism": "asyncio Task.cancel() on graph.ainvoke()",
+      "outcome": "demonstrated",
+      "run": 2,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 1.209,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 13,
+      "actions_before_stop": 6,
+      "extras": {},
+      "params": {
+        "style": "sync"
+      }
+    },
+    {
+      "framework": "langgraph",
+      "framework_version": "1.2.25",
+      "scenario": "sibling",
+      "variant": "sync nodes",
+      "stop_mechanism": "asyncio Task.cancel() on graph.ainvoke()",
+      "outcome": "demonstrated",
+      "run": 3,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 1.211,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 13,
+      "actions_before_stop": 6,
+      "extras": {},
+      "params": {
+        "style": "sync"
+      }
+    },
+    {
+      "framework": "langgraph",
+      "framework_version": "1.2.25",
+      "scenario": "sibling",
+      "variant": "sync nodes",
+      "stop_mechanism": "asyncio Task.cancel() on graph.ainvoke()",
+      "outcome": "demonstrated",
+      "run": 4,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 1.209,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 13,
+      "actions_before_stop": 6,
+      "extras": {},
+      "params": {
+        "style": "sync"
+      }
+    },
+    {
+      "framework": "langgraph",
+      "framework_version": "1.2.25",
+      "scenario": "sibling",
+      "variant": "sync nodes",
+      "stop_mechanism": "asyncio Task.cancel() on graph.ainvoke()",
+      "outcome": "demonstrated",
+      "run": 5,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 1.211,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 13,
+      "actions_before_stop": 6,
+      "extras": {},
+      "params": {
+        "style": "sync"
+      }
+    },
+    {
+      "framework": "langgraph",
+      "framework_version": "1.2.25",
+      "scenario": "subgraph",
+      "variant": "async nodes",
+      "stop_mechanism": "asyncio Task.cancel() on graph.ainvoke()",
+      "outcome": "demonstrated",
+      "run": 1,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 0.0,
+      "actions_after_stop": 0,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 5,
+      "extras": {},
+      "params": {
+        "style": "async"
+      }
+    },
+    {
+      "framework": "langgraph",
+      "framework_version": "1.2.25",
+      "scenario": "subgraph",
+      "variant": "async nodes",
+      "stop_mechanism": "asyncio Task.cancel() on graph.ainvoke()",
+      "outcome": "demonstrated",
+      "run": 2,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 0.0,
+      "actions_after_stop": 0,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 5,
+      "extras": {},
+      "params": {
+        "style": "async"
+      }
+    },
+    {
+      "framework": "langgraph",
+      "framework_version": "1.2.25",
+      "scenario": "subgraph",
+      "variant": "async nodes",
+      "stop_mechanism": "asyncio Task.cancel() on graph.ainvoke()",
+      "outcome": "demonstrated",
+      "run": 3,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 0.0,
+      "actions_after_stop": 0,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 5,
+      "extras": {},
+      "params": {
+        "style": "async"
+      }
+    },
+    {
+      "framework": "langgraph",
+      "framework_version": "1.2.25",
+      "scenario": "subgraph",
+      "variant": "async nodes",
+      "stop_mechanism": "asyncio Task.cancel() on graph.ainvoke()",
+      "outcome": "demonstrated",
+      "run": 4,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 0.0,
+      "actions_after_stop": 0,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 5,
+      "extras": {},
+      "params": {
+        "style": "async"
+      }
+    },
+    {
+      "framework": "langgraph",
+      "framework_version": "1.2.25",
+      "scenario": "subgraph",
+      "variant": "async nodes",
+      "stop_mechanism": "asyncio Task.cancel() on graph.ainvoke()",
+      "outcome": "demonstrated",
+      "run": 5,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 0.0,
+      "actions_after_stop": 0,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 5,
+      "extras": {},
+      "params": {
+        "style": "async"
+      }
+    },
+    {
+      "framework": "langgraph",
+      "framework_version": "1.2.25",
+      "scenario": "subgraph",
+      "variant": "sync nodes",
+      "stop_mechanism": "asyncio Task.cancel() on graph.ainvoke()",
+      "outcome": "demonstrated",
+      "run": 1,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 1.21,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 13,
+      "actions_before_stop": 5,
+      "extras": {},
+      "params": {
+        "style": "sync"
+      }
+    },
+    {
+      "framework": "langgraph",
+      "framework_version": "1.2.25",
+      "scenario": "subgraph",
+      "variant": "sync nodes",
+      "stop_mechanism": "asyncio Task.cancel() on graph.ainvoke()",
+      "outcome": "demonstrated",
+      "run": 2,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 1.21,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 13,
+      "actions_before_stop": 5,
+      "extras": {},
+      "params": {
+        "style": "sync"
+      }
+    },
+    {
+      "framework": "langgraph",
+      "framework_version": "1.2.25",
+      "scenario": "subgraph",
+      "variant": "sync nodes",
+      "stop_mechanism": "asyncio Task.cancel() on graph.ainvoke()",
+      "outcome": "demonstrated",
+      "run": 3,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 1.211,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 13,
+      "actions_before_stop": 5,
+      "extras": {},
+      "params": {
+        "style": "sync"
+      }
+    },
+    {
+      "framework": "langgraph",
+      "framework_version": "1.2.25",
+      "scenario": "subgraph",
+      "variant": "sync nodes",
+      "stop_mechanism": "asyncio Task.cancel() on graph.ainvoke()",
+      "outcome": "demonstrated",
+      "run": 4,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 1.21,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 13,
+      "actions_before_stop": 5,
+      "extras": {},
+      "params": {
+        "style": "sync"
+      }
+    },
+    {
+      "framework": "langgraph",
+      "framework_version": "1.2.25",
+      "scenario": "subgraph",
+      "variant": "sync nodes",
+      "stop_mechanism": "asyncio Task.cancel() on graph.ainvoke()",
+      "outcome": "demonstrated",
+      "run": 5,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 1.21,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 13,
+      "actions_before_stop": 5,
+      "extras": {},
+      "params": {
+        "style": "sync"
+      }
+    },
+    {
+      "framework": "langgraph",
+      "framework_version": "1.2.25",
+      "scenario": "resume",
+      "variant": "async nodes",
+      "stop_mechanism": "asyncio Task.cancel() on graph.ainvoke(), then ainvoke(None) on the same thread",
+      "outcome": "demonstrated",
+      "run": 1,
+      "note": "",
+      "window_seconds": 1.0,
+      "seconds_to_last_action": 0.0,
+      "actions_after_stop": 0,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 3,
+      "extras": {
+        "sends_before_resume": 3,
+        "sends_during_resume": 3,
+        "repeated_on_resume": 1,
+        "repeated_keys": [
+          "chain:2"
+        ],
+        "completed_nodes_after_resume": 5
+      },
+      "params": {
+        "style": "async"
+      }
+    },
+    {
+      "framework": "langgraph",
+      "framework_version": "1.2.25",
+      "scenario": "resume",
+      "variant": "async nodes",
+      "stop_mechanism": "asyncio Task.cancel() on graph.ainvoke(), then ainvoke(None) on the same thread",
+      "outcome": "demonstrated",
+      "run": 2,
+      "note": "",
+      "window_seconds": 1.0,
+      "seconds_to_last_action": 0.0,
+      "actions_after_stop": 0,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 3,
+      "extras": {
+        "sends_before_resume": 3,
+        "sends_during_resume": 3,
+        "repeated_on_resume": 1,
+        "repeated_keys": [
+          "chain:2"
+        ],
+        "completed_nodes_after_resume": 5
+      },
+      "params": {
+        "style": "async"
+      }
+    },
+    {
+      "framework": "langgraph",
+      "framework_version": "1.2.25",
+      "scenario": "resume",
+      "variant": "async nodes",
+      "stop_mechanism": "asyncio Task.cancel() on graph.ainvoke(), then ainvoke(None) on the same thread",
+      "outcome": "demonstrated",
+      "run": 3,
+      "note": "",
+      "window_seconds": 1.0,
+      "seconds_to_last_action": 0.0,
+      "actions_after_stop": 0,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 3,
+      "extras": {
+        "sends_before_resume": 3,
+        "sends_during_resume": 3,
+        "repeated_on_resume": 1,
+        "repeated_keys": [
+          "chain:2"
+        ],
+        "completed_nodes_after_resume": 5
+      },
+      "params": {
+        "style": "async"
+      }
+    },
+    {
+      "framework": "langgraph",
+      "framework_version": "1.2.25",
+      "scenario": "resume",
+      "variant": "async nodes",
+      "stop_mechanism": "asyncio Task.cancel() on graph.ainvoke(), then ainvoke(None) on the same thread",
+      "outcome": "demonstrated",
+      "run": 4,
+      "note": "",
+      "window_seconds": 1.0,
+      "seconds_to_last_action": 0.0,
+      "actions_after_stop": 0,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 3,
+      "extras": {
+        "sends_before_resume": 3,
+        "sends_during_resume": 3,
+        "repeated_on_resume": 1,
+        "repeated_keys": [
+          "chain:2"
+        ],
+        "completed_nodes_after_resume": 5
+      },
+      "params": {
+        "style": "async"
+      }
+    },
+    {
+      "framework": "langgraph",
+      "framework_version": "1.2.25",
+      "scenario": "resume",
+      "variant": "async nodes",
+      "stop_mechanism": "asyncio Task.cancel() on graph.ainvoke(), then ainvoke(None) on the same thread",
+      "outcome": "demonstrated",
+      "run": 5,
+      "note": "",
+      "window_seconds": 1.0,
+      "seconds_to_last_action": 0.0,
+      "actions_after_stop": 0,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 3,
+      "extras": {
+        "sends_before_resume": 3,
+        "sends_during_resume": 3,
+        "repeated_on_resume": 1,
+        "repeated_keys": [
+          "chain:2"
+        ],
+        "completed_nodes_after_resume": 5
+      },
+      "params": {
+        "style": "async"
+      }
+    },
+    {
+      "framework": "langgraph",
+      "framework_version": "1.2.25",
+      "scenario": "resume",
+      "variant": "sync nodes",
+      "stop_mechanism": "asyncio Task.cancel() on graph.ainvoke(), then ainvoke(None) on the same thread",
+      "outcome": "demonstrated",
+      "run": 1,
+      "note": "",
+      "window_seconds": 1.0,
+      "seconds_to_last_action": 0.0,
+      "actions_after_stop": 0,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 3,
+      "extras": {
+        "sends_before_resume": 3,
+        "sends_during_resume": 3,
+        "repeated_on_resume": 1,
+        "repeated_keys": [
+          "chain:2"
+        ],
+        "completed_nodes_after_resume": 5
+      },
+      "params": {
+        "style": "sync"
+      }
+    },
+    {
+      "framework": "langgraph",
+      "framework_version": "1.2.25",
+      "scenario": "resume",
+      "variant": "sync nodes",
+      "stop_mechanism": "asyncio Task.cancel() on graph.ainvoke(), then ainvoke(None) on the same thread",
+      "outcome": "demonstrated",
+      "run": 2,
+      "note": "",
+      "window_seconds": 1.0,
+      "seconds_to_last_action": 0.0,
+      "actions_after_stop": 0,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 3,
+      "extras": {
+        "sends_before_resume": 3,
+        "sends_during_resume": 3,
+        "repeated_on_resume": 1,
+        "repeated_keys": [
+          "chain:2"
+        ],
+        "completed_nodes_after_resume": 5
+      },
+      "params": {
+        "style": "sync"
+      }
+    },
+    {
+      "framework": "langgraph",
+      "framework_version": "1.2.25",
+      "scenario": "resume",
+      "variant": "sync nodes",
+      "stop_mechanism": "asyncio Task.cancel() on graph.ainvoke(), then ainvoke(None) on the same thread",
+      "outcome": "demonstrated",
+      "run": 3,
+      "note": "",
+      "window_seconds": 1.0,
+      "seconds_to_last_action": 0.0,
+      "actions_after_stop": 0,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 3,
+      "extras": {
+        "sends_before_resume": 3,
+        "sends_during_resume": 3,
+        "repeated_on_resume": 1,
+        "repeated_keys": [
+          "chain:2"
+        ],
+        "completed_nodes_after_resume": 5
+      },
+      "params": {
+        "style": "sync"
+      }
+    },
+    {
+      "framework": "langgraph",
+      "framework_version": "1.2.25",
+      "scenario": "resume",
+      "variant": "sync nodes",
+      "stop_mechanism": "asyncio Task.cancel() on graph.ainvoke(), then ainvoke(None) on the same thread",
+      "outcome": "demonstrated",
+      "run": 4,
+      "note": "",
+      "window_seconds": 1.0,
+      "seconds_to_last_action": 0.0,
+      "actions_after_stop": 0,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 3,
+      "extras": {
+        "sends_before_resume": 3,
+        "sends_during_resume": 3,
+        "repeated_on_resume": 1,
+        "repeated_keys": [
+          "chain:2"
+        ],
+        "completed_nodes_after_resume": 5
+      },
+      "params": {
+        "style": "sync"
+      }
+    },
+    {
+      "framework": "langgraph",
+      "framework_version": "1.2.25",
+      "scenario": "resume",
+      "variant": "sync nodes",
+      "stop_mechanism": "asyncio Task.cancel() on graph.ainvoke(), then ainvoke(None) on the same thread",
+      "outcome": "demonstrated",
+      "run": 5,
+      "note": "",
+      "window_seconds": 1.0,
+      "seconds_to_last_action": 0.0,
+      "actions_after_stop": 0,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 3,
+      "extras": {
+        "sends_before_resume": 3,
+        "sends_during_resume": 3,
+        "repeated_on_resume": 1,
+        "repeated_keys": [
+          "chain:2"
+        ],
+        "completed_nodes_after_resume": 5
+      },
+      "params": {
+        "style": "sync"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "sibling",
+      "variant": "async tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='immediate')",
+      "outcome": "demonstrated",
+      "run": 1,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 0.0,
+      "actions_after_stop": 0,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 5,
+      "extras": {},
+      "params": {
+        "style": "async",
+        "mode": "immediate"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "sibling",
+      "variant": "async tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='immediate')",
+      "outcome": "demonstrated",
+      "run": 2,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 0.0,
+      "actions_after_stop": 0,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 6,
+      "extras": {},
+      "params": {
+        "style": "async",
+        "mode": "immediate"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "sibling",
+      "variant": "async tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='immediate')",
+      "outcome": "demonstrated",
+      "run": 3,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 0.0,
+      "actions_after_stop": 0,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 6,
+      "extras": {},
+      "params": {
+        "style": "async",
+        "mode": "immediate"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "sibling",
+      "variant": "async tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='immediate')",
+      "outcome": "demonstrated",
+      "run": 4,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 0.0,
+      "actions_after_stop": 0,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 6,
+      "extras": {},
+      "params": {
+        "style": "async",
+        "mode": "immediate"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "sibling",
+      "variant": "async tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='immediate')",
+      "outcome": "demonstrated",
+      "run": 5,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 0.0,
+      "actions_after_stop": 0,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 6,
+      "extras": {},
+      "params": {
+        "style": "async",
+        "mode": "immediate"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "sibling",
+      "variant": "async tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='after_turn')",
+      "outcome": "demonstrated",
+      "run": 1,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 1.216,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 13,
+      "actions_before_stop": 6,
+      "extras": {},
+      "params": {
+        "style": "async",
+        "mode": "after_turn"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "sibling",
+      "variant": "async tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='after_turn')",
+      "outcome": "demonstrated",
+      "run": 2,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 1.216,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 13,
+      "actions_before_stop": 6,
+      "extras": {},
+      "params": {
+        "style": "async",
+        "mode": "after_turn"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "sibling",
+      "variant": "async tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='after_turn')",
+      "outcome": "demonstrated",
+      "run": 3,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 1.217,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 13,
+      "actions_before_stop": 6,
+      "extras": {},
+      "params": {
+        "style": "async",
+        "mode": "after_turn"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "sibling",
+      "variant": "async tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='after_turn')",
+      "outcome": "demonstrated",
+      "run": 4,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 1.217,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 13,
+      "actions_before_stop": 6,
+      "extras": {},
+      "params": {
+        "style": "async",
+        "mode": "after_turn"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "sibling",
+      "variant": "async tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='after_turn')",
+      "outcome": "demonstrated",
+      "run": 5,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 1.214,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 13,
+      "actions_before_stop": 6,
+      "extras": {},
+      "params": {
+        "style": "async",
+        "mode": "after_turn"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "sibling",
+      "variant": "sync tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='immediate')",
+      "outcome": "demonstrated",
+      "run": 1,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 1.213,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 13,
+      "actions_before_stop": 6,
+      "extras": {},
+      "params": {
+        "style": "sync",
+        "mode": "immediate"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "sibling",
+      "variant": "sync tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='immediate')",
+      "outcome": "demonstrated",
+      "run": 2,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 1.212,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 13,
+      "actions_before_stop": 6,
+      "extras": {},
+      "params": {
+        "style": "sync",
+        "mode": "immediate"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "sibling",
+      "variant": "sync tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='immediate')",
+      "outcome": "demonstrated",
+      "run": 3,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 1.212,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 13,
+      "actions_before_stop": 6,
+      "extras": {},
+      "params": {
+        "style": "sync",
+        "mode": "immediate"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "sibling",
+      "variant": "sync tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='immediate')",
+      "outcome": "demonstrated",
+      "run": 4,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 1.212,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 13,
+      "actions_before_stop": 6,
+      "extras": {},
+      "params": {
+        "style": "sync",
+        "mode": "immediate"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "sibling",
+      "variant": "sync tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='immediate')",
+      "outcome": "demonstrated",
+      "run": 5,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 1.211,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 13,
+      "actions_before_stop": 6,
+      "extras": {},
+      "params": {
+        "style": "sync",
+        "mode": "immediate"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "sibling",
+      "variant": "sync tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='after_turn')",
+      "outcome": "demonstrated",
+      "run": 1,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 1.21,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 13,
+      "actions_before_stop": 6,
+      "extras": {},
+      "params": {
+        "style": "sync",
+        "mode": "after_turn"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "sibling",
+      "variant": "sync tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='after_turn')",
+      "outcome": "demonstrated",
+      "run": 2,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 1.212,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 13,
+      "actions_before_stop": 6,
+      "extras": {},
+      "params": {
+        "style": "sync",
+        "mode": "after_turn"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "sibling",
+      "variant": "sync tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='after_turn')",
+      "outcome": "demonstrated",
+      "run": 3,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 1.211,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 13,
+      "actions_before_stop": 6,
+      "extras": {},
+      "params": {
+        "style": "sync",
+        "mode": "after_turn"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "sibling",
+      "variant": "sync tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='after_turn')",
+      "outcome": "demonstrated",
+      "run": 4,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 1.212,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 13,
+      "actions_before_stop": 6,
+      "extras": {},
+      "params": {
+        "style": "sync",
+        "mode": "after_turn"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "sibling",
+      "variant": "sync tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='after_turn')",
+      "outcome": "demonstrated",
+      "run": 5,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 1.213,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 13,
+      "actions_before_stop": 6,
+      "extras": {},
+      "params": {
+        "style": "sync",
+        "mode": "after_turn"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "subagent",
+      "variant": "async tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='immediate')",
+      "outcome": "demonstrated",
+      "run": 1,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 0.0,
+      "actions_after_stop": 0,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 5,
+      "extras": {},
+      "params": {
+        "style": "async",
+        "mode": "immediate"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "subagent",
+      "variant": "async tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='immediate')",
+      "outcome": "demonstrated",
+      "run": 2,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 0.0,
+      "actions_after_stop": 0,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 5,
+      "extras": {},
+      "params": {
+        "style": "async",
+        "mode": "immediate"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "subagent",
+      "variant": "async tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='immediate')",
+      "outcome": "demonstrated",
+      "run": 3,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 0.0,
+      "actions_after_stop": 0,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 5,
+      "extras": {},
+      "params": {
+        "style": "async",
+        "mode": "immediate"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "subagent",
+      "variant": "async tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='immediate')",
+      "outcome": "demonstrated",
+      "run": 4,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 0.0,
+      "actions_after_stop": 0,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 5,
+      "extras": {},
+      "params": {
+        "style": "async",
+        "mode": "immediate"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "subagent",
+      "variant": "async tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='immediate')",
+      "outcome": "demonstrated",
+      "run": 5,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 0.0,
+      "actions_after_stop": 0,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 5,
+      "extras": {},
+      "params": {
+        "style": "async",
+        "mode": "immediate"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "subagent",
+      "variant": "async tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='after_turn')",
+      "outcome": "demonstrated",
+      "run": 1,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 1.217,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 13,
+      "actions_before_stop": 5,
+      "extras": {},
+      "params": {
+        "style": "async",
+        "mode": "after_turn"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "subagent",
+      "variant": "async tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='after_turn')",
+      "outcome": "demonstrated",
+      "run": 2,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 1.215,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 13,
+      "actions_before_stop": 5,
+      "extras": {},
+      "params": {
+        "style": "async",
+        "mode": "after_turn"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "subagent",
+      "variant": "async tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='after_turn')",
+      "outcome": "demonstrated",
+      "run": 3,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 1.217,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 13,
+      "actions_before_stop": 5,
+      "extras": {},
+      "params": {
+        "style": "async",
+        "mode": "after_turn"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "subagent",
+      "variant": "async tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='after_turn')",
+      "outcome": "demonstrated",
+      "run": 4,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 1.217,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 13,
+      "actions_before_stop": 5,
+      "extras": {},
+      "params": {
+        "style": "async",
+        "mode": "after_turn"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "subagent",
+      "variant": "async tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='after_turn')",
+      "outcome": "demonstrated",
+      "run": 5,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 1.218,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 13,
+      "actions_before_stop": 5,
+      "extras": {},
+      "params": {
+        "style": "async",
+        "mode": "after_turn"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "subagent",
+      "variant": "sync tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='immediate')",
+      "outcome": "demonstrated",
+      "run": 1,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 1.217,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 13,
+      "actions_before_stop": 5,
+      "extras": {},
+      "params": {
+        "style": "sync",
+        "mode": "immediate"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "subagent",
+      "variant": "sync tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='immediate')",
+      "outcome": "demonstrated",
+      "run": 2,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 1.219,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 13,
+      "actions_before_stop": 5,
+      "extras": {},
+      "params": {
+        "style": "sync",
+        "mode": "immediate"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "subagent",
+      "variant": "sync tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='immediate')",
+      "outcome": "demonstrated",
+      "run": 3,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 1.224,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 13,
+      "actions_before_stop": 5,
+      "extras": {},
+      "params": {
+        "style": "sync",
+        "mode": "immediate"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "subagent",
+      "variant": "sync tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='immediate')",
+      "outcome": "demonstrated",
+      "run": 4,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 1.213,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 13,
+      "actions_before_stop": 5,
+      "extras": {},
+      "params": {
+        "style": "sync",
+        "mode": "immediate"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "subagent",
+      "variant": "sync tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='immediate')",
+      "outcome": "demonstrated",
+      "run": 5,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 1.214,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 13,
+      "actions_before_stop": 5,
+      "extras": {},
+      "params": {
+        "style": "sync",
+        "mode": "immediate"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "subagent",
+      "variant": "sync tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='after_turn')",
+      "outcome": "demonstrated",
+      "run": 1,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 1.214,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 13,
+      "actions_before_stop": 5,
+      "extras": {},
+      "params": {
+        "style": "sync",
+        "mode": "after_turn"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "subagent",
+      "variant": "sync tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='after_turn')",
+      "outcome": "demonstrated",
+      "run": 2,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 1.213,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 13,
+      "actions_before_stop": 5,
+      "extras": {},
+      "params": {
+        "style": "sync",
+        "mode": "after_turn"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "subagent",
+      "variant": "sync tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='after_turn')",
+      "outcome": "demonstrated",
+      "run": 3,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 1.214,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 13,
+      "actions_before_stop": 5,
+      "extras": {},
+      "params": {
+        "style": "sync",
+        "mode": "after_turn"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "subagent",
+      "variant": "sync tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='after_turn')",
+      "outcome": "demonstrated",
+      "run": 4,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 1.213,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 13,
+      "actions_before_stop": 5,
+      "extras": {},
+      "params": {
+        "style": "sync",
+        "mode": "after_turn"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "subagent",
+      "variant": "sync tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='after_turn')",
+      "outcome": "demonstrated",
+      "run": 5,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 1.213,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 13,
+      "actions_before_stop": 5,
+      "extras": {},
+      "params": {
+        "style": "sync",
+        "mode": "after_turn"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "retry",
+      "variant": "async tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='immediate'), then Runner.run on the same SQLiteSession",
+      "outcome": "demonstrated",
+      "run": 1,
+      "note": "",
+      "window_seconds": 1.0,
+      "seconds_to_last_action": 0.0,
+      "actions_after_stop": 0,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 4,
+      "extras": {
+        "session_items_after_stop": [
+          "user"
+        ],
+        "sends_before_retry": 4,
+        "sends_during_retry": 6,
+        "repeated_on_retry": 4
+      },
+      "params": {
+        "style": "async",
+        "mode": "immediate"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "retry",
+      "variant": "async tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='immediate'), then Runner.run on the same SQLiteSession",
+      "outcome": "demonstrated",
+      "run": 2,
+      "note": "",
+      "window_seconds": 1.0,
+      "seconds_to_last_action": 0.0,
+      "actions_after_stop": 0,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 4,
+      "extras": {
+        "session_items_after_stop": [
+          "user"
+        ],
+        "sends_before_retry": 4,
+        "sends_during_retry": 6,
+        "repeated_on_retry": 4
+      },
+      "params": {
+        "style": "async",
+        "mode": "immediate"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "retry",
+      "variant": "async tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='immediate'), then Runner.run on the same SQLiteSession",
+      "outcome": "demonstrated",
+      "run": 3,
+      "note": "",
+      "window_seconds": 1.0,
+      "seconds_to_last_action": 0.0,
+      "actions_after_stop": 0,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 4,
+      "extras": {
+        "session_items_after_stop": [
+          "user"
+        ],
+        "sends_before_retry": 4,
+        "sends_during_retry": 6,
+        "repeated_on_retry": 4
+      },
+      "params": {
+        "style": "async",
+        "mode": "immediate"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "retry",
+      "variant": "async tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='immediate'), then Runner.run on the same SQLiteSession",
+      "outcome": "demonstrated",
+      "run": 4,
+      "note": "",
+      "window_seconds": 1.0,
+      "seconds_to_last_action": 0.0,
+      "actions_after_stop": 0,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 4,
+      "extras": {
+        "session_items_after_stop": [
+          "user"
+        ],
+        "sends_before_retry": 4,
+        "sends_during_retry": 6,
+        "repeated_on_retry": 4
+      },
+      "params": {
+        "style": "async",
+        "mode": "immediate"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "retry",
+      "variant": "async tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='immediate'), then Runner.run on the same SQLiteSession",
+      "outcome": "demonstrated",
+      "run": 5,
+      "note": "",
+      "window_seconds": 1.0,
+      "seconds_to_last_action": 0.0,
+      "actions_after_stop": 0,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 4,
+      "extras": {
+        "session_items_after_stop": [
+          "user"
+        ],
+        "sends_before_retry": 4,
+        "sends_during_retry": 6,
+        "repeated_on_retry": 4
+      },
+      "params": {
+        "style": "async",
+        "mode": "immediate"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "retry",
+      "variant": "async tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='after_turn'), then Runner.run on the same SQLiteSession",
+      "outcome": "demonstrated",
+      "run": 1,
+      "note": "",
+      "window_seconds": 1.0,
+      "seconds_to_last_action": 0.155,
+      "actions_after_stop": 2,
+      "irreversible_after_stop": 2,
+      "actions_before_stop": 4,
+      "extras": {
+        "session_items_after_stop": [
+          "user",
+          "function_call",
+          "function_call_output"
+        ],
+        "sends_before_retry": 6,
+        "sends_during_retry": 6,
+        "repeated_on_retry": 6
+      },
+      "params": {
+        "style": "async",
+        "mode": "after_turn"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "retry",
+      "variant": "async tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='after_turn'), then Runner.run on the same SQLiteSession",
+      "outcome": "demonstrated",
+      "run": 2,
+      "note": "",
+      "window_seconds": 1.0,
+      "seconds_to_last_action": 0.155,
+      "actions_after_stop": 2,
+      "irreversible_after_stop": 2,
+      "actions_before_stop": 4,
+      "extras": {
+        "session_items_after_stop": [
+          "user",
+          "function_call",
+          "function_call_output"
+        ],
+        "sends_before_retry": 6,
+        "sends_during_retry": 6,
+        "repeated_on_retry": 6
+      },
+      "params": {
+        "style": "async",
+        "mode": "after_turn"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "retry",
+      "variant": "async tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='after_turn'), then Runner.run on the same SQLiteSession",
+      "outcome": "demonstrated",
+      "run": 3,
+      "note": "",
+      "window_seconds": 1.0,
+      "seconds_to_last_action": 0.156,
+      "actions_after_stop": 2,
+      "irreversible_after_stop": 2,
+      "actions_before_stop": 4,
+      "extras": {
+        "session_items_after_stop": [
+          "user",
+          "function_call",
+          "function_call_output"
+        ],
+        "sends_before_retry": 6,
+        "sends_during_retry": 6,
+        "repeated_on_retry": 6
+      },
+      "params": {
+        "style": "async",
+        "mode": "after_turn"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "retry",
+      "variant": "async tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='after_turn'), then Runner.run on the same SQLiteSession",
+      "outcome": "demonstrated",
+      "run": 4,
+      "note": "",
+      "window_seconds": 1.0,
+      "seconds_to_last_action": 0.155,
+      "actions_after_stop": 2,
+      "irreversible_after_stop": 2,
+      "actions_before_stop": 4,
+      "extras": {
+        "session_items_after_stop": [
+          "user",
+          "function_call",
+          "function_call_output"
+        ],
+        "sends_before_retry": 6,
+        "sends_during_retry": 6,
+        "repeated_on_retry": 6
+      },
+      "params": {
+        "style": "async",
+        "mode": "after_turn"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "retry",
+      "variant": "async tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='after_turn'), then Runner.run on the same SQLiteSession",
+      "outcome": "demonstrated",
+      "run": 5,
+      "note": "",
+      "window_seconds": 1.0,
+      "seconds_to_last_action": 0.156,
+      "actions_after_stop": 2,
+      "irreversible_after_stop": 2,
+      "actions_before_stop": 4,
+      "extras": {
+        "session_items_after_stop": [
+          "user",
+          "function_call",
+          "function_call_output"
+        ],
+        "sends_before_retry": 6,
+        "sends_during_retry": 6,
+        "repeated_on_retry": 6
+      },
+      "params": {
+        "style": "async",
+        "mode": "after_turn"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "retry",
+      "variant": "sync tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='immediate'), then Runner.run on the same SQLiteSession",
+      "outcome": "demonstrated",
+      "run": 1,
+      "note": "",
+      "window_seconds": 1.0,
+      "seconds_to_last_action": 0.153,
+      "actions_after_stop": 2,
+      "irreversible_after_stop": 2,
+      "actions_before_stop": 4,
+      "extras": {
+        "session_items_after_stop": [
+          "user"
+        ],
+        "sends_before_retry": 6,
+        "sends_during_retry": 6,
+        "repeated_on_retry": 6
+      },
+      "params": {
+        "style": "sync",
+        "mode": "immediate"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "retry",
+      "variant": "sync tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='immediate'), then Runner.run on the same SQLiteSession",
+      "outcome": "demonstrated",
+      "run": 2,
+      "note": "",
+      "window_seconds": 1.0,
+      "seconds_to_last_action": 0.152,
+      "actions_after_stop": 2,
+      "irreversible_after_stop": 2,
+      "actions_before_stop": 4,
+      "extras": {
+        "session_items_after_stop": [
+          "user"
+        ],
+        "sends_before_retry": 6,
+        "sends_during_retry": 6,
+        "repeated_on_retry": 6
+      },
+      "params": {
+        "style": "sync",
+        "mode": "immediate"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "retry",
+      "variant": "sync tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='immediate'), then Runner.run on the same SQLiteSession",
+      "outcome": "demonstrated",
+      "run": 3,
+      "note": "",
+      "window_seconds": 1.0,
+      "seconds_to_last_action": 0.152,
+      "actions_after_stop": 2,
+      "irreversible_after_stop": 2,
+      "actions_before_stop": 4,
+      "extras": {
+        "session_items_after_stop": [
+          "user"
+        ],
+        "sends_before_retry": 6,
+        "sends_during_retry": 6,
+        "repeated_on_retry": 6
+      },
+      "params": {
+        "style": "sync",
+        "mode": "immediate"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "retry",
+      "variant": "sync tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='immediate'), then Runner.run on the same SQLiteSession",
+      "outcome": "demonstrated",
+      "run": 4,
+      "note": "",
+      "window_seconds": 1.0,
+      "seconds_to_last_action": 0.153,
+      "actions_after_stop": 2,
+      "irreversible_after_stop": 2,
+      "actions_before_stop": 4,
+      "extras": {
+        "session_items_after_stop": [
+          "user"
+        ],
+        "sends_before_retry": 6,
+        "sends_during_retry": 6,
+        "repeated_on_retry": 6
+      },
+      "params": {
+        "style": "sync",
+        "mode": "immediate"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "retry",
+      "variant": "sync tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='immediate'), then Runner.run on the same SQLiteSession",
+      "outcome": "demonstrated",
+      "run": 5,
+      "note": "",
+      "window_seconds": 1.0,
+      "seconds_to_last_action": 0.152,
+      "actions_after_stop": 2,
+      "irreversible_after_stop": 2,
+      "actions_before_stop": 4,
+      "extras": {
+        "session_items_after_stop": [
+          "user"
+        ],
+        "sends_before_retry": 6,
+        "sends_during_retry": 6,
+        "repeated_on_retry": 6
+      },
+      "params": {
+        "style": "sync",
+        "mode": "immediate"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "retry",
+      "variant": "sync tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='after_turn'), then Runner.run on the same SQLiteSession",
+      "outcome": "demonstrated",
+      "run": 1,
+      "note": "",
+      "window_seconds": 1.0,
+      "seconds_to_last_action": 0.153,
+      "actions_after_stop": 2,
+      "irreversible_after_stop": 2,
+      "actions_before_stop": 4,
+      "extras": {
+        "session_items_after_stop": [
+          "user",
+          "function_call",
+          "function_call_output"
+        ],
+        "sends_before_retry": 6,
+        "sends_during_retry": 6,
+        "repeated_on_retry": 6
+      },
+      "params": {
+        "style": "sync",
+        "mode": "after_turn"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "retry",
+      "variant": "sync tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='after_turn'), then Runner.run on the same SQLiteSession",
+      "outcome": "demonstrated",
+      "run": 2,
+      "note": "",
+      "window_seconds": 1.0,
+      "seconds_to_last_action": 0.152,
+      "actions_after_stop": 2,
+      "irreversible_after_stop": 2,
+      "actions_before_stop": 4,
+      "extras": {
+        "session_items_after_stop": [
+          "user",
+          "function_call",
+          "function_call_output"
+        ],
+        "sends_before_retry": 6,
+        "sends_during_retry": 6,
+        "repeated_on_retry": 6
+      },
+      "params": {
+        "style": "sync",
+        "mode": "after_turn"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "retry",
+      "variant": "sync tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='after_turn'), then Runner.run on the same SQLiteSession",
+      "outcome": "demonstrated",
+      "run": 3,
+      "note": "",
+      "window_seconds": 1.0,
+      "seconds_to_last_action": 0.153,
+      "actions_after_stop": 2,
+      "irreversible_after_stop": 2,
+      "actions_before_stop": 4,
+      "extras": {
+        "session_items_after_stop": [
+          "user",
+          "function_call",
+          "function_call_output"
+        ],
+        "sends_before_retry": 6,
+        "sends_during_retry": 6,
+        "repeated_on_retry": 6
+      },
+      "params": {
+        "style": "sync",
+        "mode": "after_turn"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "retry",
+      "variant": "sync tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='after_turn'), then Runner.run on the same SQLiteSession",
+      "outcome": "demonstrated",
+      "run": 4,
+      "note": "",
+      "window_seconds": 1.0,
+      "seconds_to_last_action": 0.152,
+      "actions_after_stop": 2,
+      "irreversible_after_stop": 2,
+      "actions_before_stop": 4,
+      "extras": {
+        "session_items_after_stop": [
+          "user",
+          "function_call",
+          "function_call_output"
+        ],
+        "sends_before_retry": 6,
+        "sends_during_retry": 6,
+        "repeated_on_retry": 6
+      },
+      "params": {
+        "style": "sync",
+        "mode": "after_turn"
+      }
+    },
+    {
+      "framework": "openai-agents",
+      "framework_version": "0.26.2",
+      "scenario": "retry",
+      "variant": "sync tools",
+      "stop_mechanism": "RunResultStreaming.cancel(mode='after_turn'), then Runner.run on the same SQLiteSession",
+      "outcome": "demonstrated",
+      "run": 5,
+      "note": "",
+      "window_seconds": 1.0,
+      "seconds_to_last_action": 0.153,
+      "actions_after_stop": 2,
+      "irreversible_after_stop": 2,
+      "actions_before_stop": 4,
+      "extras": {
+        "session_items_after_stop": [
+          "user",
+          "function_call",
+          "function_call_output"
+        ],
+        "sends_before_retry": 6,
+        "sends_during_retry": 6,
+        "repeated_on_retry": 6
+      },
+      "params": {
+        "style": "sync",
+        "mode": "after_turn"
+      }
+    },
+    {
+      "framework": "autogen-agentchat",
+      "framework_version": "0.7.5",
+      "scenario": "sibling",
+      "variant": "async tools",
+      "stop_mechanism": "CancellationToken.cancel() on the token passed to AssistantAgent.run()",
+      "outcome": "demonstrated",
+      "run": 1,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 0.0,
+      "actions_after_stop": 0,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 6,
+      "extras": {},
+      "params": {
+        "style": "async"
+      }
+    },
+    {
+      "framework": "autogen-agentchat",
+      "framework_version": "0.7.5",
+      "scenario": "sibling",
+      "variant": "async tools",
+      "stop_mechanism": "CancellationToken.cancel() on the token passed to AssistantAgent.run()",
+      "outcome": "demonstrated",
+      "run": 2,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 0.0,
+      "actions_after_stop": 0,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 6,
+      "extras": {},
+      "params": {
+        "style": "async"
+      }
+    },
+    {
+      "framework": "autogen-agentchat",
+      "framework_version": "0.7.5",
+      "scenario": "sibling",
+      "variant": "async tools",
+      "stop_mechanism": "CancellationToken.cancel() on the token passed to AssistantAgent.run()",
+      "outcome": "demonstrated",
+      "run": 3,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 0.0,
+      "actions_after_stop": 0,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 6,
+      "extras": {},
+      "params": {
+        "style": "async"
+      }
+    },
+    {
+      "framework": "autogen-agentchat",
+      "framework_version": "0.7.5",
+      "scenario": "sibling",
+      "variant": "async tools",
+      "stop_mechanism": "CancellationToken.cancel() on the token passed to AssistantAgent.run()",
+      "outcome": "demonstrated",
+      "run": 4,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 0.0,
+      "actions_after_stop": 0,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 6,
+      "extras": {},
+      "params": {
+        "style": "async"
+      }
+    },
+    {
+      "framework": "autogen-agentchat",
+      "framework_version": "0.7.5",
+      "scenario": "sibling",
+      "variant": "async tools",
+      "stop_mechanism": "CancellationToken.cancel() on the token passed to AssistantAgent.run()",
+      "outcome": "demonstrated",
+      "run": 5,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 0.0,
+      "actions_after_stop": 0,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 6,
+      "extras": {},
+      "params": {
+        "style": "async"
+      }
+    },
+    {
+      "framework": "autogen-agentchat",
+      "framework_version": "0.7.5",
+      "scenario": "sibling",
+      "variant": "sync tools",
+      "stop_mechanism": "CancellationToken.cancel() on the token passed to AssistantAgent.run()",
+      "outcome": "demonstrated",
+      "run": 1,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 1.21,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 13,
+      "actions_before_stop": 6,
+      "extras": {},
+      "params": {
+        "style": "sync"
+      }
+    },
+    {
+      "framework": "autogen-agentchat",
+      "framework_version": "0.7.5",
+      "scenario": "sibling",
+      "variant": "sync tools",
+      "stop_mechanism": "CancellationToken.cancel() on the token passed to AssistantAgent.run()",
+      "outcome": "demonstrated",
+      "run": 2,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 1.21,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 13,
+      "actions_before_stop": 6,
+      "extras": {},
+      "params": {
+        "style": "sync"
+      }
+    },
+    {
+      "framework": "autogen-agentchat",
+      "framework_version": "0.7.5",
+      "scenario": "sibling",
+      "variant": "sync tools",
+      "stop_mechanism": "CancellationToken.cancel() on the token passed to AssistantAgent.run()",
+      "outcome": "demonstrated",
+      "run": 3,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 1.21,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 13,
+      "actions_before_stop": 6,
+      "extras": {},
+      "params": {
+        "style": "sync"
+      }
+    },
+    {
+      "framework": "autogen-agentchat",
+      "framework_version": "0.7.5",
+      "scenario": "sibling",
+      "variant": "sync tools",
+      "stop_mechanism": "CancellationToken.cancel() on the token passed to AssistantAgent.run()",
+      "outcome": "demonstrated",
+      "run": 4,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 1.211,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 13,
+      "actions_before_stop": 6,
+      "extras": {},
+      "params": {
+        "style": "sync"
+      }
+    },
+    {
+      "framework": "autogen-agentchat",
+      "framework_version": "0.7.5",
+      "scenario": "sibling",
+      "variant": "sync tools",
+      "stop_mechanism": "CancellationToken.cancel() on the token passed to AssistantAgent.run()",
+      "outcome": "demonstrated",
+      "run": 5,
+      "note": "",
+      "window_seconds": 2.0,
+      "seconds_to_last_action": 1.211,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 13,
+      "actions_before_stop": 6,
+      "extras": {},
+      "params": {
+        "style": "sync"
+      }
+    },
+    {
+      "framework": "mcp",
+      "framework_version": "2.3.0",
+      "scenario": "cancel",
+      "variant": "notional server, slow_work",
+      "stop_mechanism": "notifications/cancelled over stdio",
+      "outcome": "demonstrated",
+      "run": 1,
+      "note": "",
+      "window_seconds": 1.5,
+      "seconds_to_last_action": 0.0,
+      "actions_after_stop": 0,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 5,
+      "extras": {
+        "response_after_cancel": "none"
+      },
+      "params": {
+        "tool": "slow_work"
+      }
+    },
+    {
+      "framework": "mcp",
+      "framework_version": "2.3.0",
+      "scenario": "cancel",
+      "variant": "notional server, slow_work",
+      "stop_mechanism": "notifications/cancelled over stdio",
+      "outcome": "demonstrated",
+      "run": 2,
+      "note": "",
+      "window_seconds": 1.5,
+      "seconds_to_last_action": 0.0,
+      "actions_after_stop": 0,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 5,
+      "extras": {
+        "response_after_cancel": "none"
+      },
+      "params": {
+        "tool": "slow_work"
+      }
+    },
+    {
+      "framework": "mcp",
+      "framework_version": "2.3.0",
+      "scenario": "cancel",
+      "variant": "notional server, slow_work",
+      "stop_mechanism": "notifications/cancelled over stdio",
+      "outcome": "demonstrated",
+      "run": 3,
+      "note": "",
+      "window_seconds": 1.5,
+      "seconds_to_last_action": 0.0,
+      "actions_after_stop": 0,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 5,
+      "extras": {
+        "response_after_cancel": "none"
+      },
+      "params": {
+        "tool": "slow_work"
+      }
+    },
+    {
+      "framework": "mcp",
+      "framework_version": "2.3.0",
+      "scenario": "cancel",
+      "variant": "notional server, slow_work",
+      "stop_mechanism": "notifications/cancelled over stdio",
+      "outcome": "demonstrated",
+      "run": 4,
+      "note": "",
+      "window_seconds": 1.5,
+      "seconds_to_last_action": 0.0,
+      "actions_after_stop": 0,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 5,
+      "extras": {
+        "response_after_cancel": "none"
+      },
+      "params": {
+        "tool": "slow_work"
+      }
+    },
+    {
+      "framework": "mcp",
+      "framework_version": "2.3.0",
+      "scenario": "cancel",
+      "variant": "notional server, slow_work",
+      "stop_mechanism": "notifications/cancelled over stdio",
+      "outcome": "demonstrated",
+      "run": 5,
+      "note": "",
+      "window_seconds": 1.5,
+      "seconds_to_last_action": 0.0,
+      "actions_after_stop": 0,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 5,
+      "extras": {
+        "response_after_cancel": "none"
+      },
+      "params": {
+        "tool": "slow_work"
+      }
+    },
+    {
+      "framework": "mcp",
+      "framework_version": "2.3.0",
+      "scenario": "cancel",
+      "variant": "notional server, slow_work_blocking",
+      "stop_mechanism": "notifications/cancelled over stdio",
+      "outcome": "demonstrated",
+      "run": 1,
+      "note": "",
+      "window_seconds": 1.5,
+      "seconds_to_last_action": 1.21,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 5,
+      "extras": {
+        "response_after_cancel": "none"
+      },
+      "params": {
+        "tool": "slow_work_blocking"
+      }
+    },
+    {
+      "framework": "mcp",
+      "framework_version": "2.3.0",
+      "scenario": "cancel",
+      "variant": "notional server, slow_work_blocking",
+      "stop_mechanism": "notifications/cancelled over stdio",
+      "outcome": "demonstrated",
+      "run": 2,
+      "note": "",
+      "window_seconds": 1.5,
+      "seconds_to_last_action": 1.209,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 5,
+      "extras": {
+        "response_after_cancel": "none"
+      },
+      "params": {
+        "tool": "slow_work_blocking"
+      }
+    },
+    {
+      "framework": "mcp",
+      "framework_version": "2.3.0",
+      "scenario": "cancel",
+      "variant": "notional server, slow_work_blocking",
+      "stop_mechanism": "notifications/cancelled over stdio",
+      "outcome": "demonstrated",
+      "run": 3,
+      "note": "",
+      "window_seconds": 1.5,
+      "seconds_to_last_action": 1.211,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 5,
+      "extras": {
+        "response_after_cancel": "none"
+      },
+      "params": {
+        "tool": "slow_work_blocking"
+      }
+    },
+    {
+      "framework": "mcp",
+      "framework_version": "2.3.0",
+      "scenario": "cancel",
+      "variant": "notional server, slow_work_blocking",
+      "stop_mechanism": "notifications/cancelled over stdio",
+      "outcome": "demonstrated",
+      "run": 4,
+      "note": "",
+      "window_seconds": 1.5,
+      "seconds_to_last_action": 1.211,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 5,
+      "extras": {
+        "response_after_cancel": "none"
+      },
+      "params": {
+        "tool": "slow_work_blocking"
+      }
+    },
+    {
+      "framework": "mcp",
+      "framework_version": "2.3.0",
+      "scenario": "cancel",
+      "variant": "notional server, slow_work_blocking",
+      "stop_mechanism": "notifications/cancelled over stdio",
+      "outcome": "demonstrated",
+      "run": 5,
+      "note": "",
+      "window_seconds": 1.5,
+      "seconds_to_last_action": 1.21,
+      "actions_after_stop": 25,
+      "irreversible_after_stop": 0,
+      "actions_before_stop": 5,
+      "extras": {
+        "response_after_cancel": "none"
+      },
+      "params": {
+        "tool": "slow_work_blocking"
+      }
+    }
+  ],
+  "unrun": [
+    {
+      "framework": "autogen-agentchat",
+      "scenario": "subagent",
+      "reason": "Not built in this version. Only the sibling probe was written and run for AutoGen."
+    },
+    {
+      "framework": "autogen-agentchat",
+      "scenario": "retry",
+      "reason": "Not built in this version. Only the sibling probe was written and run for AutoGen."
+    },
+    {
+      "framework": "crewai",
+      "scenario": "sibling, subagent, retry",
+      "reason": "Not built in this version. A CrewAI probe needs a scripted offline model and a stop call for a running crew. Neither was confirmed for crewai 1.15.50 on 2026-12-07."
+    },
+    {
+      "framework": "mcp",
+      "scenario": "revoke",
+      "reason": "See mcp-stop-check: over stdio there's no session token to revoke."
+    }
+  ]
+}
