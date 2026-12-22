@@ -4,6 +4,8 @@
 
 Runnable stop tests for real agent frameworks. Notional tools, scripted offline models, three numbers per run.
 
+Tested on Windows, macOS and Linux. [See the test runs](https://github.com/mylessaulibio/stop-probes/actions/workflows/tests.yml).
+
 ## Try it in 60 seconds
 
 You need Python 3.10 or newer and git. No API keys.
