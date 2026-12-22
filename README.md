@@ -1,5 +1,7 @@
 # stop-probes
 
+[![tests](https://github.com/mylessaulibio/stop-probes/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/mylessaulibio/stop-probes/actions/workflows/tests.yml)
+
 Runnable stop tests for real agent frameworks. Notional tools, scripted offline models, three numbers per run.
 
 ## Try it in 60 seconds
@@ -121,6 +123,7 @@ Extras: `.[langgraph]`, `.[openai-agents]`, `.[autogen]`. To add the MCP probe, 
 - Framework versions tested on 2026-12-07: langgraph 1.2.25, openai-agents 0.26.2, autogen-agentchat 0.7.5, mcp 2.3.0. Other versions may behave differently.
 - Real time, not virtual time. Timing moves with machine load.
 - A probe shows one code shape. Your agent's shape may differ, so run the probes that look like yours, and write your own.
+- Last tested on Dec 22, 2026: Ubuntu 26.04 Linux with Python 3.10.22 and 3.13.18, macOS 26.7.3 (arm64) with Python 3.10.11 and 3.13.17, and Windows Server 2025 with Python 3.10.11 and 3.13.17. All 20 tests passed on each, with 0 failed and 0 skipped, using langgraph 1.2.25, openai-agents 0.26.2, autogen-agentchat 0.7.5 and mcp-stop-check from its `main` branch. These tests are scheduled to run weekly on Mondays. See the [workflow runs](https://github.com/mylessaulibio/stop-probes/actions/workflows/tests.yml).
 
 ## Related public reports
 
