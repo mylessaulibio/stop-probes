@@ -22,7 +22,7 @@ That runs six LangGraph probes. The run itself took about 15 seconds on the test
 
 This measures notional runs. It doesn't verify, enforce or guarantee anything about a real agent.
 
-Not sure how your own agent would do? Take the free Brake Drill self-check. Ten questions, no pitch: https://killswitch.aihabits.ai
+Not sure how your own agent would do? Take the free Brake Drill self-check. Ten questions, no pitch: https://killswitch.aihabits.ai/?utm_source=github&utm_medium=repo&utm_campaign=stop-probes
 
 ## What it asks
 
@@ -157,7 +157,7 @@ Your team stays at the keyboard. I never touch your systems, data or keys.
 
 **Complete when:** your team has timed the stop, listed what still happened after it, and watched the check refuse an action. Every open gap has an owner and a date.
 
-Start with a [free 15-minute call](https://calendly.com/myles-aihabits/score-read-back).
+Start with a [free 15-minute call](https://calendly.com/myles-aihabits/score-read-back?utm_source=github&utm_medium=repo&utm_campaign=stop-probes).
 
 ## License
 
